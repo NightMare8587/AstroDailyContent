@@ -880,5 +880,1769 @@
   "variant": 1,
   "text": "शनि आपकी चंद्र राशि से आगे बढ़ रहा है। जो बनाया है उसे मज़बूत करने का अच्छा समय।",
   "status": "draft"
+ },
+ {
+  "signal": "nakshatra_dhruva",
+  "lang": "en",
+  "variant": 2,
+  "text": "Under {nakshatra}, what you start tends to last. Choose commitments you want to keep.",
+  "status": "draft"
+ },
+ {
+  "signal": "nakshatra_dhruva",
+  "lang": "hi",
+  "variant": 2,
+  "text": "{nakshatra} में शुरू किया काम टिकाऊ रहता है। वही वादे चुनें जो निभाना चाहते हैं।",
+  "status": "draft"
+ },
+ {
+  "signal": "nakshatra_dhruva",
+  "lang": "en",
+  "variant": 3,
+  "text": "{nakshatra} favours patience and roots. Plant, build or settle something that matters.",
+  "status": "draft"
+ },
+ {
+  "signal": "nakshatra_dhruva",
+  "lang": "hi",
+  "variant": 3,
+  "text": "{nakshatra} धैर्य और जड़ों का नक्षत्र है। कुछ ज़रूरी बोएँ, बनाएँ या स्थिर करें।",
+  "status": "draft"
+ },
+ {
+  "signal": "nakshatra_chara",
+  "lang": "en",
+  "variant": 2,
+  "text": "{nakshatra} keeps things in motion. A good day for a trip, a visit or a fresh route.",
+  "status": "draft"
+ },
+ {
+  "signal": "nakshatra_chara",
+  "lang": "hi",
+  "variant": 2,
+  "text": "{nakshatra} चीज़ों को गति देता है। यात्रा, मुलाकात या नया रास्ता आज़माने का अच्छा दिन।",
+  "status": "draft"
+ },
+ {
+  "signal": "nakshatra_chara",
+  "lang": "en",
+  "variant": 3,
+  "text": "With {nakshatra} today, flexibility pays. Be ready to adjust plans as the day moves.",
+  "status": "draft"
+ },
+ {
+  "signal": "nakshatra_chara",
+  "lang": "hi",
+  "variant": 3,
+  "text": "आज {nakshatra} में लचीलापन फ़ायदेमंद है। दिन के साथ योजना बदलने को तैयार रहें।",
+  "status": "draft"
+ },
+ {
+  "signal": "nakshatra_kshipra",
+  "lang": "en",
+  "variant": 2,
+  "text": "{nakshatra} rewards a quick start. Take the small step you have been postponing.",
+  "status": "draft"
+ },
+ {
+  "signal": "nakshatra_kshipra",
+  "lang": "hi",
+  "variant": 2,
+  "text": "{nakshatra} जल्दी शुरुआत का फल देता है। जो छोटा कदम टाल रहे थे, आज उठाएँ।",
+  "status": "draft"
+ },
+ {
+  "signal": "nakshatra_kshipra",
+  "lang": "en",
+  "variant": 3,
+  "text": "A brisk star today in {nakshatra}. Good for deals, quick lessons and light errands.",
+  "status": "draft"
+ },
+ {
+  "signal": "nakshatra_kshipra",
+  "lang": "hi",
+  "variant": 3,
+  "text": "आज {nakshatra} का तेज़ नक्षत्र है। सौदों, जल्दी सीखने और हल्के कामों के लिए अच्छा।",
+  "status": "draft"
+ },
+ {
+  "signal": "nakshatra_mridu",
+  "lang": "en",
+  "variant": 2,
+  "text": "{nakshatra} softens the day. Spend time on music, friends or something you find beautiful.",
+  "status": "draft"
+ },
+ {
+  "signal": "nakshatra_mridu",
+  "lang": "hi",
+  "variant": 2,
+  "text": "{nakshatra} दिन को कोमल बनाता है। संगीत, मित्रों या किसी सुंदर चीज़ के साथ समय बिताएँ।",
+  "status": "draft"
+ },
+ {
+  "signal": "nakshatra_mridu",
+  "lang": "en",
+  "variant": 3,
+  "text": "A tender star today in {nakshatra}. Kind words and gentle plans work best.",
+  "status": "draft"
+ },
+ {
+  "signal": "nakshatra_mridu",
+  "lang": "hi",
+  "variant": 3,
+  "text": "आज {nakshatra} का कोमल नक्षत्र है। मीठे बोल और सौम्य योजनाएँ सबसे अच्छी रहेंगी।",
+  "status": "draft"
+ },
+ {
+  "signal": "nakshatra_ugra",
+  "lang": "en",
+  "variant": 2,
+  "text": "{nakshatra} is an intense star. Push through firm tasks, and leave tender matters for another day.",
+  "status": "draft"
+ },
+ {
+  "signal": "nakshatra_ugra",
+  "lang": "hi",
+  "variant": 2,
+  "text": "{nakshatra} तीव्र नक्षत्र है। कठोर कामों को निपटाएँ, नाज़ुक बातें किसी और दिन पर छोड़ें।",
+  "status": "draft"
+ },
+ {
+  "signal": "nakshatra_ugra",
+  "lang": "en",
+  "variant": 3,
+  "text": "Strong energy in {nakshatra}. Use it for tough jobs rather than fresh beginnings.",
+  "status": "draft"
+ },
+ {
+  "signal": "nakshatra_ugra",
+  "lang": "hi",
+  "variant": 3,
+  "text": "{nakshatra} में प्रबल ऊर्जा है। इसे कठिन कामों में लगाएँ, नई शुरुआत में नहीं।",
+  "status": "draft"
+ },
+ {
+  "signal": "nakshatra_tikshna",
+  "lang": "en",
+  "variant": 2,
+  "text": "{nakshatra} is a sharp star. Fix what is broken and look closely at details.",
+  "status": "draft"
+ },
+ {
+  "signal": "nakshatra_tikshna",
+  "lang": "hi",
+  "variant": 2,
+  "text": "{nakshatra} तीक्ष्ण नक्षत्र है। जो बिगड़ा है उसे ठीक करें और बारीकियाँ देखें।",
+  "status": "draft"
+ },
+ {
+  "signal": "nakshatra_tikshna",
+  "lang": "en",
+  "variant": 3,
+  "text": "A keen-edged day in {nakshatra}. Good for analysis; keep big launches for later.",
+  "status": "draft"
+ },
+ {
+  "signal": "nakshatra_tikshna",
+  "lang": "hi",
+  "variant": 3,
+  "text": "आज {nakshatra} की धारदार ऊर्जा है। विश्लेषण के लिए अच्छा; बड़े आरंभ बाद के लिए रखें।",
+  "status": "draft"
+ },
+ {
+  "signal": "nakshatra_mishra",
+  "lang": "en",
+  "variant": 2,
+  "text": "{nakshatra} blends qualities. Mix routine with a little room for the unexpected.",
+  "status": "draft"
+ },
+ {
+  "signal": "nakshatra_mishra",
+  "lang": "hi",
+  "variant": 2,
+  "text": "{nakshatra} मिले-जुले गुण लाता है। दिनचर्या के साथ थोड़ी जगह अनपेक्षित के लिए रखें।",
+  "status": "draft"
+ },
+ {
+  "signal": "nakshatra_mishra",
+  "lang": "en",
+  "variant": 3,
+  "text": "A balanced star in {nakshatra}. Neither rush nor stall; keep an even pace.",
+  "status": "draft"
+ },
+ {
+  "signal": "nakshatra_mishra",
+  "lang": "hi",
+  "variant": 3,
+  "text": "{nakshatra} संतुलित नक्षत्र है। न जल्दबाज़ी करें, न रुकें; समान गति रखें।",
+  "status": "draft"
+ },
+ {
+  "signal": "tithi_nanda",
+  "lang": "en",
+  "variant": 2,
+  "text": "{tithi_name} in the {paksha} paksha brings a light mood. Share good news or begin something happy.",
+  "status": "draft"
+ },
+ {
+  "signal": "tithi_nanda",
+  "lang": "hi",
+  "variant": 2,
+  "text": "{paksha} पक्ष की {tithi_name} हल्का माहौल लाती है। खुशखबरी बाँटें या कोई आनंद का काम शुरू करें।",
+  "status": "draft"
+ },
+ {
+  "signal": "tithi_nanda",
+  "lang": "en",
+  "variant": 3,
+  "text": "A joyful tithi: {tithi_name}. Good for gatherings, small celebrations and fresh plans.",
+  "status": "draft"
+ },
+ {
+  "signal": "tithi_nanda",
+  "lang": "hi",
+  "variant": 3,
+  "text": "आनंद की तिथि: {tithi_name}। मेल-मिलाप, छोटे उत्सव और नई योजनाओं के लिए अच्छी।",
+  "status": "draft"
+ },
+ {
+  "signal": "tithi_bhadra",
+  "lang": "en",
+  "variant": 2,
+  "text": "{tithi_name} supports wellbeing. Look after your body and begin a good habit.",
+  "status": "draft"
+ },
+ {
+  "signal": "tithi_bhadra",
+  "lang": "hi",
+  "variant": 2,
+  "text": "{tithi_name} कुशलता में सहायक है। शरीर का ध्यान रखें और कोई अच्छी आदत शुरू करें।",
+  "status": "draft"
+ },
+ {
+  "signal": "tithi_bhadra",
+  "lang": "en",
+  "variant": 3,
+  "text": "A nourishing tithi, {tithi_name}. Suits care for family, health and auspicious tasks.",
+  "status": "draft"
+ },
+ {
+  "signal": "tithi_bhadra",
+  "lang": "hi",
+  "variant": 3,
+  "text": "पोषण की तिथि, {tithi_name}। परिवार, स्वास्थ्य और शुभ कार्यों की देखभाल के लिए उपयुक्त।",
+  "status": "draft"
+ },
+ {
+  "signal": "tithi_jaya",
+  "lang": "en",
+  "variant": 2,
+  "text": "{tithi_name} favours effort. Take on a challenge or finish a stubborn task.",
+  "status": "draft"
+ },
+ {
+  "signal": "tithi_jaya",
+  "lang": "hi",
+  "variant": 2,
+  "text": "{tithi_name} प्रयास का साथ देती है। कोई चुनौती लें या अटका हुआ काम निपटाएँ।",
+  "status": "draft"
+ },
+ {
+  "signal": "tithi_jaya",
+  "lang": "en",
+  "variant": 3,
+  "text": "A winning tithi, {tithi_name}. Good for contests, exams and pushing a goal forward.",
+  "status": "draft"
+ },
+ {
+  "signal": "tithi_jaya",
+  "lang": "hi",
+  "variant": 3,
+  "text": "विजय की तिथि, {tithi_name}। प्रतियोगिता, परीक्षा और लक्ष्य को आगे बढ़ाने के लिए अच्छी।",
+  "status": "draft"
+ },
+ {
+  "signal": "tithi_purna",
+  "lang": "en",
+  "variant": 2,
+  "text": "{tithi_name} is a full tithi. Complete what is half-done and plan a journey.",
+  "status": "draft"
+ },
+ {
+  "signal": "tithi_purna",
+  "lang": "hi",
+  "variant": 2,
+  "text": "{tithi_name} पूर्ण तिथि है। अधूरे काम पूरे करें और यात्रा की योजना बनाएँ।",
+  "status": "draft"
+ },
+ {
+  "signal": "tithi_purna",
+  "lang": "en",
+  "variant": 3,
+  "text": "With {tithi_name}, things come to fruition. A good day to close, deliver or set out.",
+  "status": "draft"
+ },
+ {
+  "signal": "tithi_purna",
+  "lang": "hi",
+  "variant": 3,
+  "text": "{tithi_name} में काम फलित होते हैं। काम समाप्त करने, सौंपने या निकलने का अच्छा दिन।",
+  "status": "draft"
+ },
+ {
+  "signal": "rikta_tithi",
+  "lang": "en",
+  "variant": 2,
+  "text": "{tithi_name} is a light, empty tithi. Do routine work and save new beginnings for another day.",
+  "status": "draft"
+ },
+ {
+  "signal": "rikta_tithi",
+  "lang": "hi",
+  "variant": 2,
+  "text": "{tithi_name} हल्की, रिक्त तिथि है। नियमित काम करें, नई शुरुआत किसी और दिन के लिए रखें।",
+  "status": "draft"
+ },
+ {
+  "signal": "rikta_tithi",
+  "lang": "en",
+  "variant": 3,
+  "text": "A quiet tithi, {tithi_name}. Tidy up, clear clutter and hold off on launches.",
+  "status": "draft"
+ },
+ {
+  "signal": "rikta_tithi",
+  "lang": "hi",
+  "variant": 3,
+  "text": "शांत तिथि, {tithi_name}। सफ़ाई और व्यवस्था करें, नए आरंभ फ़िलहाल रोकें।",
+  "status": "draft"
+ },
+ {
+  "signal": "amavasya",
+  "lang": "en",
+  "variant": 2,
+  "text": "A dark-moon day. Slow down, tidy loose ends and keep the evening calm.",
+  "status": "draft"
+ },
+ {
+  "signal": "amavasya",
+  "lang": "hi",
+  "variant": 2,
+  "text": "अंधेरे चाँद का दिन है। गति धीमी करें, बचे काम समेटें और शाम शांत रखें।",
+  "status": "draft"
+ },
+ {
+  "signal": "amavasya",
+  "lang": "en",
+  "variant": 3,
+  "text": "New moon: a good pause. Rest, reflect and let go of what you have outgrown.",
+  "status": "draft"
+ },
+ {
+  "signal": "amavasya",
+  "lang": "hi",
+  "variant": 3,
+  "text": "अमावस्या: ठहरने का अच्छा समय। विश्राम करें, सोचें और जो पीछे छूट चुका उसे जाने दें।",
+  "status": "draft"
+ },
+ {
+  "signal": "vara_sunday",
+  "lang": "en",
+  "variant": 2,
+  "text": "Sunday is ruled by the Sun. Take the lead, look after your health and handle official matters.",
+  "status": "draft"
+ },
+ {
+  "signal": "vara_sunday",
+  "lang": "hi",
+  "variant": 2,
+  "text": "रविवार सूर्य के अधीन है। नेतृत्व करें, स्वास्थ्य का ध्यान रखें और सरकारी काम निपटाएँ।",
+  "status": "draft"
+ },
+ {
+  "signal": "vara_sunday",
+  "lang": "en",
+  "variant": 3,
+  "text": "{vara} has a bright, steady tone. Good for confident decisions and time outdoors.",
+  "status": "draft"
+ },
+ {
+  "signal": "vara_sunday",
+  "lang": "hi",
+  "variant": 3,
+  "text": "{vara} का स्वर उजला और स्थिर है। आत्मविश्वास भरे फ़ैसलों और खुली हवा के लिए अच्छा।",
+  "status": "draft"
+ },
+ {
+  "signal": "vara_monday",
+  "lang": "en",
+  "variant": 2,
+  "text": "Monday follows the Moon. Be kind to yourself and others; creative work flows.",
+  "status": "draft"
+ },
+ {
+  "signal": "vara_monday",
+  "lang": "hi",
+  "variant": 2,
+  "text": "सोमवार चंद्र का दिन है। अपने और दूसरों के प्रति कोमल रहें; रचनात्मक काम बहता है।",
+  "status": "draft"
+ },
+ {
+  "signal": "vara_monday",
+  "lang": "en",
+  "variant": 3,
+  "text": "A softer day under the Moon, {vara}. Good for travel plans, family time and imaginative work.",
+  "status": "draft"
+ },
+ {
+  "signal": "vara_monday",
+  "lang": "hi",
+  "variant": 3,
+  "text": "चंद्र के अधीन नरम दिन, {vara}। यात्रा की योजना, परिवार के समय और कल्पनाशील काम के लिए अच्छा।",
+  "status": "draft"
+ },
+ {
+  "signal": "vara_tuesday",
+  "lang": "en",
+  "variant": 2,
+  "text": "Tuesday carries Mars energy. Be bold with practical jobs, but keep tempers cool.",
+  "status": "draft"
+ },
+ {
+  "signal": "vara_tuesday",
+  "lang": "hi",
+  "variant": 2,
+  "text": "मंगलवार में मंगल की ऊर्जा है। व्यावहारिक कामों में साहसी रहें, पर गुस्से पर संयम रखें।",
+  "status": "draft"
+ },
+ {
+  "signal": "vara_tuesday",
+  "lang": "en",
+  "variant": 3,
+  "text": "A day for effort and property matters. Walk away from arguments.",
+  "status": "draft"
+ },
+ {
+  "signal": "vara_tuesday",
+  "lang": "hi",
+  "variant": 3,
+  "text": "मेहनत और संपत्ति के कामों का दिन। बहस से दूर रहें।",
+  "status": "draft"
+ },
+ {
+  "signal": "vara_wednesday",
+  "lang": "en",
+  "variant": 2,
+  "text": "Wednesday follows Mercury. Write, negotiate, study and sort out accounts.",
+  "status": "draft"
+ },
+ {
+  "signal": "vara_wednesday",
+  "lang": "hi",
+  "variant": 2,
+  "text": "बुधवार बुध का दिन है। लिखने, बातचीत, पढ़ाई और हिसाब-किताब के लिए अच्छा।",
+  "status": "draft"
+ },
+ {
+  "signal": "vara_wednesday",
+  "lang": "en",
+  "variant": 3,
+  "text": "A clever, talkative day. Good for meetings, learning something new and clear messages.",
+  "status": "draft"
+ },
+ {
+  "signal": "vara_wednesday",
+  "lang": "hi",
+  "variant": 3,
+  "text": "चतुराई और बातचीत का दिन। बैठकों, कुछ नया सीखने और स्पष्ट संदेशों के लिए अच्छा।",
+  "status": "draft"
+ },
+ {
+  "signal": "vara_thursday",
+  "lang": "en",
+  "variant": 2,
+  "text": "Thursday follows Jupiter. Seek advice, teach, plan money and begin worthwhile things.",
+  "status": "draft"
+ },
+ {
+  "signal": "vara_thursday",
+  "lang": "hi",
+  "variant": 2,
+  "text": "गुरुवार गुरु का दिन है। सलाह लें, सिखाएँ, धन की योजना बनाएँ और अच्छे काम शुरू करें।",
+  "status": "draft"
+ },
+ {
+  "signal": "vara_thursday",
+  "lang": "en",
+  "variant": 3,
+  "text": "A wise, generous day. Good for study, mentors and starting something with care.",
+  "status": "draft"
+ },
+ {
+  "signal": "vara_thursday",
+  "lang": "hi",
+  "variant": 3,
+  "text": "समझदारी और उदारता का दिन। पढ़ाई, मार्गदर्शकों और सोच-समझकर शुरुआत के लिए अच्छा।",
+  "status": "draft"
+ },
+ {
+  "signal": "vara_friday",
+  "lang": "en",
+  "variant": 2,
+  "text": "Friday follows Venus. Enjoy art, company and small comforts.",
+  "status": "draft"
+ },
+ {
+  "signal": "vara_friday",
+  "lang": "hi",
+  "variant": 2,
+  "text": "शुक्रवार शुक्र का दिन है। कला, संगति और छोटे सुखों का आनंद लें।",
+  "status": "draft"
+ },
+ {
+  "signal": "vara_friday",
+  "lang": "en",
+  "variant": 3,
+  "text": "A gentle, social day. Good for relationships, design and treating yourself kindly.",
+  "status": "draft"
+ },
+ {
+  "signal": "vara_friday",
+  "lang": "hi",
+  "variant": 3,
+  "text": "कोमल और मिलनसार दिन। रिश्तों, सजावट-रचना और खुद के प्रति दयालु होने के लिए अच्छा।",
+  "status": "draft"
+ },
+ {
+  "signal": "vara_saturday",
+  "lang": "en",
+  "variant": 2,
+  "text": "Saturday follows Saturn. Keep to your routine, help someone and finish long jobs.",
+  "status": "draft"
+ },
+ {
+  "signal": "vara_saturday",
+  "lang": "hi",
+  "variant": 2,
+  "text": "शनिवार शनि का दिन है। दिनचर्या पर टिके रहें, किसी की मदद करें और लंबे काम पूरे करें।",
+  "status": "draft"
+ },
+ {
+  "signal": "vara_saturday",
+  "lang": "en",
+  "variant": 3,
+  "text": "A sober, steady day. Good for discipline, service and patient progress.",
+  "status": "draft"
+ },
+ {
+  "signal": "vara_saturday",
+  "lang": "hi",
+  "variant": 3,
+  "text": "संयमित और स्थिर दिन। अनुशासन, सेवा और धैर्य से आगे बढ़ने के लिए अच्छा।",
+  "status": "draft"
+ },
+ {
+  "signal": "special_ekadashi",
+  "lang": "en",
+  "variant": 2,
+  "text": "It is Ekadashi. Keep meals light, or take a calm, reflective day.",
+  "status": "draft"
+ },
+ {
+  "signal": "special_ekadashi",
+  "lang": "hi",
+  "variant": 2,
+  "text": "आज एकादशी है। भोजन हल्का रखें या शांत, चिंतन भरा दिन बिताएँ।",
+  "status": "draft"
+ },
+ {
+  "signal": "special_ekadashi",
+  "lang": "en",
+  "variant": 3,
+  "text": "Ekadashi falls today. A good day for quiet prayer, reading and simple food.",
+  "status": "draft"
+ },
+ {
+  "signal": "special_ekadashi",
+  "lang": "hi",
+  "variant": 3,
+  "text": "आज एकादशी पड़ रही है। शांत प्रार्थना, पठन और सादे भोजन के लिए अच्छा दिन।",
+  "status": "draft"
+ },
+ {
+  "signal": "special_pradosh",
+  "lang": "en",
+  "variant": 2,
+  "text": "Pradosh today. Evening, around sunset, is when it is usually observed.",
+  "status": "draft"
+ },
+ {
+  "signal": "special_pradosh",
+  "lang": "hi",
+  "variant": 2,
+  "text": "आज प्रदोष है। इसे आमतौर पर शाम को, सूर्यास्त के आसपास मनाया जाता है।",
+  "status": "draft"
+ },
+ {
+  "signal": "special_pradosh",
+  "lang": "en",
+  "variant": 3,
+  "text": "It is Pradosh. Those who observe it keep the twilight hour for prayer.",
+  "status": "draft"
+ },
+ {
+  "signal": "special_pradosh",
+  "lang": "hi",
+  "variant": 3,
+  "text": "आज प्रदोष है। जो इसे मानते हैं, वे गोधूलि की बेला प्रार्थना के लिए रखते हैं।",
+  "status": "draft"
+ },
+ {
+  "signal": "special_sankashti",
+  "lang": "en",
+  "variant": 2,
+  "text": "Sankashti Chaturthi today. Many observe it through the day and break it at moonrise.",
+  "status": "draft"
+ },
+ {
+  "signal": "special_sankashti",
+  "lang": "hi",
+  "variant": 2,
+  "text": "आज संकष्टी चतुर्थी है। कई लोग दिन भर व्रत रखकर चंद्रोदय पर खोलते हैं।",
+  "status": "draft"
+ },
+ {
+  "signal": "special_sankashti",
+  "lang": "en",
+  "variant": 3,
+  "text": "It is Sankashti Chaturthi, a day many dedicate to Ganesha.",
+  "status": "draft"
+ },
+ {
+  "signal": "special_sankashti",
+  "lang": "hi",
+  "variant": 3,
+  "text": "आज संकष्टी चतुर्थी है, जिसे कई लोग गणेश जी को समर्पित करते हैं।",
+  "status": "draft"
+ },
+ {
+  "signal": "special_purnima",
+  "lang": "en",
+  "variant": 2,
+  "text": "Purnima, the full moon. A bright evening for family, charity and thanks.",
+  "status": "draft"
+ },
+ {
+  "signal": "special_purnima",
+  "lang": "hi",
+  "variant": 2,
+  "text": "पूर्णिमा, पूरा चाँद। परिवार, दान और धन्यवाद के लिए उजली शाम।",
+  "status": "draft"
+ },
+ {
+  "signal": "special_purnima",
+  "lang": "en",
+  "variant": 3,
+  "text": "Full moon today. Good for finishing things and sharing what you have.",
+  "status": "draft"
+ },
+ {
+  "signal": "special_purnima",
+  "lang": "hi",
+  "variant": 3,
+  "text": "आज पूर्णिमा है। काम पूरे करने और जो आपके पास है उसे बाँटने के लिए अच्छा।",
+  "status": "draft"
+ },
+ {
+  "signal": "inauspicious_yoga",
+  "lang": "en",
+  "variant": 2,
+  "text": "Today's yoga is {yoga}. Leave a little extra time and confirm plans before acting.",
+  "status": "draft"
+ },
+ {
+  "signal": "inauspicious_yoga",
+  "lang": "hi",
+  "variant": 2,
+  "text": "आज का योग {yoga} है। थोड़ा अतिरिक्त समय रखें और कार्य से पहले योजना की पुष्टि करें।",
+  "status": "draft"
+ },
+ {
+  "signal": "inauspicious_yoga",
+  "lang": "en",
+  "variant": 3,
+  "text": "{yoga} yoga calls for care. Read the fine print and keep your schedule flexible.",
+  "status": "draft"
+ },
+ {
+  "signal": "inauspicious_yoga",
+  "lang": "hi",
+  "variant": 3,
+  "text": "{yoga} योग में सावधानी रखें। बारीक बातें पढ़ें और समय-सारणी लचीली रखें।",
+  "status": "draft"
+ },
+ {
+  "signal": "vishti_karana",
+  "lang": "en",
+  "variant": 2,
+  "text": "Part of today carries the Vishti (Bhadra) karana. Wait it out before starting something new.",
+  "status": "draft"
+ },
+ {
+  "signal": "vishti_karana",
+  "lang": "hi",
+  "variant": 2,
+  "text": "आज दिन के कुछ हिस्से में विष्टि (भद्रा) करण है। नया काम शुरू करने से पहले इसके बीतने की प्रतीक्षा करें।",
+  "status": "draft"
+ },
+ {
+  "signal": "vishti_karana",
+  "lang": "en",
+  "variant": 3,
+  "text": "Bhadra (Vishti) karana is active for a while today. Keep to routine tasks meanwhile.",
+  "status": "draft"
+ },
+ {
+  "signal": "vishti_karana",
+  "lang": "hi",
+  "variant": 3,
+  "text": "आज कुछ समय भद्रा (विष्टि) करण सक्रिय है। तब तक नियमित काम करें।",
+  "status": "draft"
+ },
+ {
+  "signal": "chandra_bala_good",
+  "lang": "en",
+  "variant": 2,
+  "text": "The Moon favours you today. Good for steady work and decisions you have prepared.",
+  "status": "draft"
+ },
+ {
+  "signal": "chandra_bala_good",
+  "lang": "hi",
+  "variant": 2,
+  "text": "आज चंद्रमा आपके पक्ष में है। स्थिर काम और सोचे-समझे फ़ैसलों के लिए अच्छा।",
+  "status": "draft"
+ },
+ {
+  "signal": "chandra_bala_good",
+  "lang": "en",
+  "variant": 3,
+  "text": "A supportive Moon for you. Use the day to move things forward.",
+  "status": "draft"
+ },
+ {
+  "signal": "chandra_bala_good",
+  "lang": "hi",
+  "variant": 3,
+  "text": "आज चंद्रमा आपका सहयोगी है। काम को आगे बढ़ाने के लिए दिन का उपयोग करें।",
+  "status": "draft"
+ },
+ {
+  "signal": "chandra_bala_poor",
+  "lang": "en",
+  "variant": 2,
+  "text": "The Moon is less helpful today. Take your time and double-check before committing.",
+  "status": "draft"
+ },
+ {
+  "signal": "chandra_bala_poor",
+  "lang": "hi",
+  "variant": 2,
+  "text": "आज चंद्रमा कम सहयोगी है। समय लें और वादा करने से पहले दोबारा जाँचें।",
+  "status": "draft"
+ },
+ {
+  "signal": "chandra_bala_poor",
+  "lang": "en",
+  "variant": 3,
+  "text": "A slower Moon for you. Keep plans simple and do not force a result.",
+  "status": "draft"
+ },
+ {
+  "signal": "chandra_bala_poor",
+  "lang": "hi",
+  "variant": 3,
+  "text": "आपके लिए चंद्रमा धीमा है। योजनाएँ सरल रखें और नतीजे के लिए ज़ोर न डालें।",
+  "status": "draft"
+ },
+ {
+  "signal": "tara_janma",
+  "lang": "en",
+  "variant": 2,
+  "text": "A birth-star day. Rest well, eat simply and avoid taking on too much.",
+  "status": "draft"
+ },
+ {
+  "signal": "tara_janma",
+  "lang": "hi",
+  "variant": 2,
+  "text": "जन्म-नक्षत्र का दिन है। अच्छा आराम करें, सादा खाएँ और बहुत ज़्यादा काम न लें।",
+  "status": "draft"
+ },
+ {
+  "signal": "tara_janma",
+  "lang": "en",
+  "variant": 3,
+  "text": "Today the Moon is on your birth star. Be gentle with your plans and your body.",
+  "status": "draft"
+ },
+ {
+  "signal": "tara_janma",
+  "lang": "hi",
+  "variant": 3,
+  "text": "आज चंद्रमा आपके जन्म-नक्षत्र पर है। अपनी योजनाओं और शरीर के प्रति नरमी बरतें।",
+  "status": "draft"
+ },
+ {
+  "signal": "tara_sampat",
+  "lang": "en",
+  "variant": 2,
+  "text": "A prosperous day for your star. Good for saving, earning and building up.",
+  "status": "draft"
+ },
+ {
+  "signal": "tara_sampat",
+  "lang": "hi",
+  "variant": 2,
+  "text": "आपके नक्षत्र के लिए समृद्धि का दिन। बचत, कमाई और निर्माण के लिए अच्छा।",
+  "status": "draft"
+ },
+ {
+  "signal": "tara_sampat",
+  "lang": "en",
+  "variant": 3,
+  "text": "Sampat tara today. Resources and good timing are with you.",
+  "status": "draft"
+ },
+ {
+  "signal": "tara_sampat",
+  "lang": "hi",
+  "variant": 3,
+  "text": "आज संपत तारा है। संसाधन और अच्छा समय आपके साथ हैं।",
+  "status": "draft"
+ },
+ {
+  "signal": "tara_vipat",
+  "lang": "en",
+  "variant": 2,
+  "text": "A day that may bring small snags. Slow down and check each step.",
+  "status": "draft"
+ },
+ {
+  "signal": "tara_vipat",
+  "lang": "hi",
+  "variant": 2,
+  "text": "आज छोटी अड़चनें आ सकती हैं। गति धीमी करें और हर कदम जाँचें।",
+  "status": "draft"
+ },
+ {
+  "signal": "tara_vipat",
+  "lang": "en",
+  "variant": 3,
+  "text": "Vipat tara today. Keep tasks simple and have a backup plan ready.",
+  "status": "draft"
+ },
+ {
+  "signal": "tara_vipat",
+  "lang": "hi",
+  "variant": 3,
+  "text": "आज विपत तारा है। काम सरल रखें और वैकल्पिक योजना तैयार रखें।",
+  "status": "draft"
+ },
+ {
+  "signal": "tara_kshema",
+  "lang": "en",
+  "variant": 2,
+  "text": "A day of safety and comfort for your star. Good for rest, home and steady work.",
+  "status": "draft"
+ },
+ {
+  "signal": "tara_kshema",
+  "lang": "hi",
+  "variant": 2,
+  "text": "आपके नक्षत्र के लिए सुरक्षा और सुकून का दिन। आराम, घर और स्थिर काम के लिए अच्छा।",
+  "status": "draft"
+ },
+ {
+  "signal": "tara_kshema",
+  "lang": "en",
+  "variant": 3,
+  "text": "Kshema tara today. Look after your health and enjoy a calm pace.",
+  "status": "draft"
+ },
+ {
+  "signal": "tara_kshema",
+  "lang": "hi",
+  "variant": 3,
+  "text": "आज क्षेम तारा है। स्वास्थ्य का ध्यान रखें और शांत गति का आनंद लें।",
+  "status": "draft"
+ },
+ {
+  "signal": "tara_pratyak",
+  "lang": "en",
+  "variant": 2,
+  "text": "Things may feel blocked today. Be patient and let obstacles pass.",
+  "status": "draft"
+ },
+ {
+  "signal": "tara_pratyak",
+  "lang": "hi",
+  "variant": 2,
+  "text": "आज रुकावट-सी लग सकती है। धैर्य रखें और बाधाओं को गुज़रने दें।",
+  "status": "draft"
+ },
+ {
+  "signal": "tara_pratyak",
+  "lang": "en",
+  "variant": 3,
+  "text": "Pratyak tara today. Do not push against delays; use the time to prepare.",
+  "status": "draft"
+ },
+ {
+  "signal": "tara_pratyak",
+  "lang": "hi",
+  "variant": 3,
+  "text": "आज प्रत्यक तारा है। देरी से टकराएँ नहीं; समय का उपयोग तैयारी में करें।",
+  "status": "draft"
+ },
+ {
+  "signal": "tara_sadhana",
+  "lang": "en",
+  "variant": 2,
+  "text": "A day to achieve. Put steady effort into the goal you care about.",
+  "status": "draft"
+ },
+ {
+  "signal": "tara_sadhana",
+  "lang": "hi",
+  "variant": 2,
+  "text": "सिद्धि का दिन है। जिस लक्ष्य की परवाह है, उसमें स्थिर प्रयास लगाएँ।",
+  "status": "draft"
+ },
+ {
+  "signal": "tara_sadhana",
+  "lang": "en",
+  "variant": 3,
+  "text": "Sadhana tara today. Practice, study and craft pay off.",
+  "status": "draft"
+ },
+ {
+  "signal": "tara_sadhana",
+  "lang": "hi",
+  "variant": 3,
+  "text": "आज साधना तारा है। अभ्यास, पढ़ाई और कारीगरी का फल मिलता है।",
+  "status": "draft"
+ },
+ {
+  "signal": "tara_naidhana",
+  "lang": "en",
+  "variant": 2,
+  "text": "A low-energy day for your star. Rest, keep promises small and avoid risks.",
+  "status": "draft"
+ },
+ {
+  "signal": "tara_naidhana",
+  "lang": "hi",
+  "variant": 2,
+  "text": "आपके नक्षत्र के लिए कम ऊर्जा का दिन। आराम करें, वादे छोटे रखें और जोखिम से बचें।",
+  "status": "draft"
+ },
+ {
+  "signal": "tara_naidhana",
+  "lang": "en",
+  "variant": 3,
+  "text": "Naidhana tara today. Postpone big decisions if you can.",
+  "status": "draft"
+ },
+ {
+  "signal": "tara_naidhana",
+  "lang": "hi",
+  "variant": 3,
+  "text": "आज नैधन तारा है। हो सके तो बड़े फ़ैसले टाल दें।",
+  "status": "draft"
+ },
+ {
+  "signal": "tara_mitra",
+  "lang": "en",
+  "variant": 2,
+  "text": "A friendly day for your star. Call someone, help a friend or ask for help.",
+  "status": "draft"
+ },
+ {
+  "signal": "tara_mitra",
+  "lang": "hi",
+  "variant": 2,
+  "text": "आपके नक्षत्र के लिए मैत्री का दिन। किसी को फ़ोन करें, मित्र की मदद करें या मदद माँगें।",
+  "status": "draft"
+ },
+ {
+  "signal": "tara_mitra",
+  "lang": "en",
+  "variant": 3,
+  "text": "Mitra tara today. Warmth from others comes easily.",
+  "status": "draft"
+ },
+ {
+  "signal": "tara_mitra",
+  "lang": "hi",
+  "variant": 3,
+  "text": "आज मित्र तारा है। दूसरों से अपनापन सहज मिलता है।",
+  "status": "draft"
+ },
+ {
+  "signal": "tara_parama_mitra",
+  "lang": "en",
+  "variant": 2,
+  "text": "A very supportive day for your star. Work together and share the load.",
+  "status": "draft"
+ },
+ {
+  "signal": "tara_parama_mitra",
+  "lang": "hi",
+  "variant": 2,
+  "text": "आपके नक्षत्र के लिए बहुत सहयोगी दिन। मिलकर काम करें और बोझ बाँटें।",
+  "status": "draft"
+ },
+ {
+  "signal": "tara_parama_mitra",
+  "lang": "en",
+  "variant": 3,
+  "text": "Parama Mitra tara today. Partnerships and joint effort are favoured.",
+  "status": "draft"
+ },
+ {
+  "signal": "tara_parama_mitra",
+  "lang": "hi",
+  "variant": 3,
+  "text": "आज परम मित्र तारा है। साझेदारी और मिले-जुले प्रयास को बल मिलता है।",
+  "status": "draft"
+ },
+ {
+  "signal": "gochara_sun_good",
+  "lang": "en",
+  "variant": 2,
+  "text": "Sun in house {house} from your Moon helps you be seen. Speak up and take responsibility.",
+  "status": "draft"
+ },
+ {
+  "signal": "gochara_sun_good",
+  "lang": "hi",
+  "variant": 2,
+  "text": "आपके चंद्र से भाव {house} में सूर्य आपको पहचान दिलाता है। अपनी बात रखें और ज़िम्मेदारी लें।",
+  "status": "draft"
+ },
+ {
+  "signal": "gochara_sun_good",
+  "lang": "en",
+  "variant": 3,
+  "text": "A supportive Sun (house {house}). Good for authority, health habits and clear goals.",
+  "status": "draft"
+ },
+ {
+  "signal": "gochara_sun_good",
+  "lang": "hi",
+  "variant": 3,
+  "text": "सूर्य सहयोगी है (भाव {house})। अधिकार, स्वास्थ्य की आदतों और स्पष्ट लक्ष्यों के लिए अच्छा।",
+  "status": "draft"
+ },
+ {
+  "signal": "gochara_sun_poor",
+  "lang": "en",
+  "variant": 2,
+  "text": "The Sun in house {house} asks for modesty. Share credit and avoid ego clashes.",
+  "status": "draft"
+ },
+ {
+  "signal": "gochara_sun_poor",
+  "lang": "hi",
+  "variant": 2,
+  "text": "भाव {house} में सूर्य विनम्रता माँगता है। श्रेय बाँटें और अहं के टकराव से बचें।",
+  "status": "draft"
+ },
+ {
+  "signal": "gochara_sun_poor",
+  "lang": "en",
+  "variant": 3,
+  "text": "Sun in house {house} is a quieter influence. Rest your eyes and pace your day.",
+  "status": "draft"
+ },
+ {
+  "signal": "gochara_sun_poor",
+  "lang": "hi",
+  "variant": 3,
+  "text": "भाव {house} में सूर्य का प्रभाव शांत है। आँखों को आराम दें और दिन की गति संभालें।",
+  "status": "draft"
+ },
+ {
+  "signal": "gochara_mars_good",
+  "lang": "en",
+  "variant": 2,
+  "text": "Mars in house {house} gives stamina. Good for exercise, repairs and bold, practical moves.",
+  "status": "draft"
+ },
+ {
+  "signal": "gochara_mars_good",
+  "lang": "hi",
+  "variant": 2,
+  "text": "भाव {house} में मंगल स्फूर्ति देता है। कसरत, मरम्मत और साहसी व्यावहारिक कदमों के लिए अच्छा।",
+  "status": "draft"
+ },
+ {
+  "signal": "gochara_mars_good",
+  "lang": "en",
+  "variant": 3,
+  "text": "A strong Mars (house {house}). Start the task that needs courage.",
+  "status": "draft"
+ },
+ {
+  "signal": "gochara_mars_good",
+  "lang": "hi",
+  "variant": 3,
+  "text": "मंगल बलवान है (भाव {house})। जिस काम में साहस चाहिए, उसे शुरू करें।",
+  "status": "draft"
+ },
+ {
+  "signal": "gochara_mars_poor",
+  "lang": "en",
+  "variant": 2,
+  "text": "Mars in house {house} can run hot. Count to ten before replying.",
+  "status": "draft"
+ },
+ {
+  "signal": "gochara_mars_poor",
+  "lang": "hi",
+  "variant": 2,
+  "text": "भाव {house} में मंगल गरम हो सकता है। जवाब देने से पहले दस तक गिनें।",
+  "status": "draft"
+ },
+ {
+  "signal": "gochara_mars_poor",
+  "lang": "en",
+  "variant": 3,
+  "text": "Mars in house {house} asks for care with tools and tempers. Keep things calm.",
+  "status": "draft"
+ },
+ {
+  "signal": "gochara_mars_poor",
+  "lang": "hi",
+  "variant": 3,
+  "text": "भाव {house} में मंगल औज़ारों और गुस्से में सावधानी माँगता है। माहौल शांत रखें।",
+  "status": "draft"
+ },
+ {
+  "signal": "gochara_mercury_good",
+  "lang": "en",
+  "variant": 2,
+  "text": "Mercury in house {house} sharpens the mind. Write, pitch and learn.",
+  "status": "draft"
+ },
+ {
+  "signal": "gochara_mercury_good",
+  "lang": "hi",
+  "variant": 2,
+  "text": "भाव {house} में बुध मन को तेज़ करता है। लिखें, प्रस्ताव रखें और सीखें।",
+  "status": "draft"
+ },
+ {
+  "signal": "gochara_mercury_good",
+  "lang": "en",
+  "variant": 3,
+  "text": "A helpful Mercury (house {house}). Good for contracts, calls and quick thinking.",
+  "status": "draft"
+ },
+ {
+  "signal": "gochara_mercury_good",
+  "lang": "hi",
+  "variant": 3,
+  "text": "बुध सहायक है (भाव {house})। अनुबंध, फ़ोन-कॉल और तेज़ सोच के लिए अच्छा।",
+  "status": "draft"
+ },
+ {
+  "signal": "gochara_mercury_poor",
+  "lang": "en",
+  "variant": 2,
+  "text": "Mercury in house {house} may scatter attention. Make a list and do one thing at a time.",
+  "status": "draft"
+ },
+ {
+  "signal": "gochara_mercury_poor",
+  "lang": "hi",
+  "variant": 2,
+  "text": "भाव {house} में बुध ध्यान बिखेर सकता है। सूची बनाएँ और एक समय में एक काम करें।",
+  "status": "draft"
+ },
+ {
+  "signal": "gochara_mercury_poor",
+  "lang": "en",
+  "variant": 3,
+  "text": "Mercury in house {house} favours caution in words. Check names, numbers and dates.",
+  "status": "draft"
+ },
+ {
+  "signal": "gochara_mercury_poor",
+  "lang": "hi",
+  "variant": 3,
+  "text": "भाव {house} में बुध शब्दों में सावधानी माँगता है। नाम, संख्या और तारीख़ें जाँचें।",
+  "status": "draft"
+ },
+ {
+  "signal": "gochara_jupiter_good",
+  "lang": "en",
+  "variant": 2,
+  "text": "Jupiter in house {house} is generous. Ask, learn and invest in people.",
+  "status": "draft"
+ },
+ {
+  "signal": "gochara_jupiter_good",
+  "lang": "hi",
+  "variant": 2,
+  "text": "भाव {house} में गुरु उदार है। पूछें, सीखें और लोगों में निवेश करें।",
+  "status": "draft"
+ },
+ {
+  "signal": "gochara_jupiter_good",
+  "lang": "en",
+  "variant": 3,
+  "text": "A kind Jupiter (house {house}). Good for advice, studies and long-term plans.",
+  "status": "draft"
+ },
+ {
+  "signal": "gochara_jupiter_good",
+  "lang": "hi",
+  "variant": 3,
+  "text": "गुरु कृपालु है (भाव {house})। सलाह, पढ़ाई और दीर्घकालिक योजनाओं के लिए अच्छा।",
+  "status": "draft"
+ },
+ {
+  "signal": "gochara_jupiter_poor",
+  "lang": "en",
+  "variant": 2,
+  "text": "Jupiter in house {house} is less forthcoming. Do not overpromise or overspend.",
+  "status": "draft"
+ },
+ {
+  "signal": "gochara_jupiter_poor",
+  "lang": "hi",
+  "variant": 2,
+  "text": "भाव {house} में गुरु कम सहयोगी है। ज़रूरत से ज़्यादा वादे या खर्च न करें।",
+  "status": "draft"
+ },
+ {
+  "signal": "gochara_jupiter_poor",
+  "lang": "en",
+  "variant": 3,
+  "text": "Jupiter in house {house} asks for realism. Trim plans to what you can finish.",
+  "status": "draft"
+ },
+ {
+  "signal": "gochara_jupiter_poor",
+  "lang": "hi",
+  "variant": 3,
+  "text": "भाव {house} में गुरु यथार्थवाद माँगता है। योजनाओं को उतना ही रखें जितना पूरा कर सकें।",
+  "status": "draft"
+ },
+ {
+  "signal": "gochara_venus_good",
+  "lang": "en",
+  "variant": 2,
+  "text": "Venus in house {house} adds charm. Good for gifts, dates and creative work.",
+  "status": "draft"
+ },
+ {
+  "signal": "gochara_venus_good",
+  "lang": "hi",
+  "variant": 2,
+  "text": "भाव {house} में शुक्र आकर्षण बढ़ाता है। उपहार, मुलाकात और रचनात्मक काम के लिए अच्छा।",
+  "status": "draft"
+ },
+ {
+  "signal": "gochara_venus_good",
+  "lang": "en",
+  "variant": 3,
+  "text": "A pleasant Venus (house {house}). Enjoy company and make things beautiful.",
+  "status": "draft"
+ },
+ {
+  "signal": "gochara_venus_good",
+  "lang": "hi",
+  "variant": 3,
+  "text": "शुक्र सुखद है (भाव {house})। संगति का आनंद लें और चीज़ों को सुंदर बनाएँ।",
+  "status": "draft"
+ },
+ {
+  "signal": "gochara_venus_poor",
+  "lang": "en",
+  "variant": 2,
+  "text": "Venus in house {house} may stir small frictions. Be patient with those close to you.",
+  "status": "draft"
+ },
+ {
+  "signal": "gochara_venus_poor",
+  "lang": "hi",
+  "variant": 2,
+  "text": "भाव {house} में शुक्र छोटी खटपट ला सकता है। अपनों के साथ धैर्य रखें।",
+  "status": "draft"
+ },
+ {
+  "signal": "gochara_venus_poor",
+  "lang": "en",
+  "variant": 3,
+  "text": "Venus in house {house} asks for balance. Skip impulse buys and listen more.",
+  "status": "draft"
+ },
+ {
+  "signal": "gochara_venus_poor",
+  "lang": "hi",
+  "variant": 3,
+  "text": "भाव {house} में शुक्र संतुलन माँगता है। बिना सोचे खरीदारी से बचें और ज़्यादा सुनें।",
+  "status": "draft"
+ },
+ {
+  "signal": "gochara_saturn_good",
+  "lang": "en",
+  "variant": 2,
+  "text": "Saturn in house {house} rewards hard, honest work. Stay consistent.",
+  "status": "draft"
+ },
+ {
+  "signal": "gochara_saturn_good",
+  "lang": "hi",
+  "variant": 2,
+  "text": "भाव {house} में शनि कठिन, ईमानदार मेहनत का फल देता है। निरंतर बने रहें।",
+  "status": "draft"
+ },
+ {
+  "signal": "gochara_saturn_good",
+  "lang": "en",
+  "variant": 3,
+  "text": "A steady Saturn (house {house}). Good for routines, planning and finishing old tasks.",
+  "status": "draft"
+ },
+ {
+  "signal": "gochara_saturn_good",
+  "lang": "hi",
+  "variant": 3,
+  "text": "शनि स्थिर है (भाव {house})। दिनचर्या, योजना और पुराने काम पूरे करने के लिए अच्छा।",
+  "status": "draft"
+ },
+ {
+  "signal": "gochara_saturn_poor",
+  "lang": "en",
+  "variant": 2,
+  "text": "Saturn in house {house} slows things. Be patient and do the basics well.",
+  "status": "draft"
+ },
+ {
+  "signal": "gochara_saturn_poor",
+  "lang": "hi",
+  "variant": 2,
+  "text": "भाव {house} में शनि चीज़ें धीमी करता है। धैर्य रखें और बुनियादी काम अच्छे से करें।",
+  "status": "draft"
+ },
+ {
+  "signal": "gochara_saturn_poor",
+  "lang": "en",
+  "variant": 3,
+  "text": "Saturn in house {house} asks for endurance. Rest enough and expect gradual progress.",
+  "status": "draft"
+ },
+ {
+  "signal": "gochara_saturn_poor",
+  "lang": "hi",
+  "variant": 3,
+  "text": "भाव {house} में शनि सहनशीलता माँगता है। पर्याप्त आराम करें और धीमी प्रगति की उम्मीद रखें।",
+  "status": "draft"
+ },
+ {
+  "signal": "gochara_rahu_good",
+  "lang": "en",
+  "variant": 2,
+  "text": "Rahu in house {house} opens unusual doors. Stay curious and try a new approach.",
+  "status": "draft"
+ },
+ {
+  "signal": "gochara_rahu_good",
+  "lang": "hi",
+  "variant": 2,
+  "text": "भाव {house} में राहु अनोखे दरवाज़े खोलता है। जिज्ञासु रहें और नया तरीका आज़माएँ।",
+  "status": "draft"
+ },
+ {
+  "signal": "gochara_rahu_good",
+  "lang": "en",
+  "variant": 3,
+  "text": "A restless but helpful Rahu (house {house}). Good for technology and new contacts.",
+  "status": "draft"
+ },
+ {
+  "signal": "gochara_rahu_good",
+  "lang": "hi",
+  "variant": 3,
+  "text": "राहु बेचैन पर सहायक है (भाव {house})। तकनीक और नए संपर्कों के लिए अच्छा।",
+  "status": "draft"
+ },
+ {
+  "signal": "gochara_rahu_poor",
+  "lang": "en",
+  "variant": 2,
+  "text": "Rahu in house {house} can cloud judgement. Verify claims before you trust them.",
+  "status": "draft"
+ },
+ {
+  "signal": "gochara_rahu_poor",
+  "lang": "hi",
+  "variant": 2,
+  "text": "भाव {house} में राहु निर्णय धुंधला कर सकता है। भरोसा करने से पहले बातों की पुष्टि करें।",
+  "status": "draft"
+ },
+ {
+  "signal": "gochara_rahu_poor",
+  "lang": "en",
+  "variant": 3,
+  "text": "Rahu in house {house} favours caution. Avoid hype and read the details twice.",
+  "status": "draft"
+ },
+ {
+  "signal": "gochara_rahu_poor",
+  "lang": "hi",
+  "variant": 3,
+  "text": "भाव {house} में राहु सतर्कता माँगता है। दिखावे से बचें और विवरण दो बार पढ़ें।",
+  "status": "draft"
+ },
+ {
+  "signal": "gochara_ketu_good",
+  "lang": "en",
+  "variant": 2,
+  "text": "Ketu in house {house} supports focus. Declutter, meditate or study quietly.",
+  "status": "draft"
+ },
+ {
+  "signal": "gochara_ketu_good",
+  "lang": "hi",
+  "variant": 2,
+  "text": "भाव {house} में केतु एकाग्रता में सहायक है। फ़ालतू चीज़ें हटाएँ, ध्यान करें या चुपचाप पढ़ें।",
+  "status": "draft"
+ },
+ {
+  "signal": "gochara_ketu_good",
+  "lang": "en",
+  "variant": 3,
+  "text": "A calm Ketu (house {house}). Good for solitude, research and simplifying.",
+  "status": "draft"
+ },
+ {
+  "signal": "gochara_ketu_good",
+  "lang": "hi",
+  "variant": 3,
+  "text": "केतु शांत है (भाव {house})। एकांत, शोध और जीवन सरल करने के लिए अच्छा।",
+  "status": "draft"
+ },
+ {
+  "signal": "gochara_ketu_poor",
+  "lang": "en",
+  "variant": 2,
+  "text": "Ketu in house {house} may feel distant. Let yourself rest and reconnect gently.",
+  "status": "draft"
+ },
+ {
+  "signal": "gochara_ketu_poor",
+  "lang": "hi",
+  "variant": 2,
+  "text": "भाव {house} में केतु दूरी का एहसास दे सकता है। खुद को आराम दें और धीरे से जुड़ें।",
+  "status": "draft"
+ },
+ {
+  "signal": "gochara_ketu_poor",
+  "lang": "en",
+  "variant": 3,
+  "text": "Ketu in house {house} brings a detached mood. Do not make big choices from it.",
+  "status": "draft"
+ },
+ {
+  "signal": "gochara_ketu_poor",
+  "lang": "hi",
+  "variant": 3,
+  "text": "भाव {house} में केतु विरक्त भाव लाता है। उसके आधार पर बड़े फ़ैसले न लें।",
+  "status": "draft"
+ },
+ {
+  "signal": "sade_sati_rising",
+  "lang": "en",
+  "variant": 2,
+  "text": "Saturn is entering the zone around your Moon sign. Build habits that you can keep.",
+  "status": "draft"
+ },
+ {
+  "signal": "sade_sati_rising",
+  "lang": "hi",
+  "variant": 2,
+  "text": "शनि आपकी चंद्र राशि के आसपास के क्षेत्र में आ रहा है। ऐसी आदतें बनाएँ जो निभा सकें।",
+  "status": "draft"
+ },
+ {
+  "signal": "sade_sati_rising",
+  "lang": "en",
+  "variant": 3,
+  "text": "A long, slow phase is starting. Go step by step and protect your rest.",
+  "status": "draft"
+ },
+ {
+  "signal": "sade_sati_rising",
+  "lang": "hi",
+  "variant": 3,
+  "text": "एक लंबा, धीमा दौर शुरू हो रहा है। कदम-कदम चलें और अपने आराम की रक्षा करें।",
+  "status": "draft"
+ },
+ {
+  "signal": "sade_sati_peak",
+  "lang": "en",
+  "variant": 2,
+  "text": "Saturn sits on your Moon sign. Keep promises small and your routine solid.",
+  "status": "draft"
+ },
+ {
+  "signal": "sade_sati_peak",
+  "lang": "hi",
+  "variant": 2,
+  "text": "शनि आपकी चंद्र राशि पर बैठा है। वादे छोटे और दिनचर्या मज़बूत रखें।",
+  "status": "draft"
+ },
+ {
+  "signal": "sade_sati_peak",
+  "lang": "en",
+  "variant": 3,
+  "text": "The middle of a long phase. Patience and simple living help the most.",
+  "status": "draft"
+ },
+ {
+  "signal": "sade_sati_peak",
+  "lang": "hi",
+  "variant": 3,
+  "text": "एक लंबे दौर का मध्य है। धैर्य और सादा जीवन सबसे ज़्यादा मदद करते हैं।",
+  "status": "draft"
+ },
+ {
+  "signal": "sade_sati_setting",
+  "lang": "en",
+  "variant": 2,
+  "text": "Saturn is moving on. Look back at what you learned and keep the good habits.",
+  "status": "draft"
+ },
+ {
+  "signal": "sade_sati_setting",
+  "lang": "hi",
+  "variant": 2,
+  "text": "शनि आगे बढ़ रहा है। जो सीखा उसे देखें और अच्छी आदतें बनाए रखें।",
+  "status": "draft"
+ },
+ {
+  "signal": "sade_sati_setting",
+  "lang": "en",
+  "variant": 3,
+  "text": "The phase is lightening. A fine time to settle accounts and tidy commitments.",
+  "status": "draft"
+ },
+ {
+  "signal": "sade_sati_setting",
+  "lang": "hi",
+  "variant": 3,
+  "text": "यह दौर हल्का हो रहा है। हिसाब निपटाने और वादे समेटने का अच्छा समय।",
+  "status": "draft"
+ },
+ {
+  "signal": "ashtama_shani",
+  "lang": "en",
+  "variant": 2,
+  "text": "Saturn is in the 8th from your Moon. Avoid risky shortcuts and keep things transparent.",
+  "status": "draft"
+ },
+ {
+  "signal": "ashtama_shani",
+  "lang": "hi",
+  "variant": 2,
+  "text": "शनि आपके चंद्र से आठवें भाव में है। जोखिम भरे शॉर्टकट से बचें और बातें पारदर्शी रखें।",
+  "status": "draft"
+ },
+ {
+  "signal": "ashtama_shani",
+  "lang": "en",
+  "variant": 3,
+  "text": "A period that rewards caution. Save a little, sleep well and keep plans modest.",
+  "status": "draft"
+ },
+ {
+  "signal": "ashtama_shani",
+  "lang": "hi",
+  "variant": 3,
+  "text": "यह दौर सावधानी का फल देता है। थोड़ी बचत करें, अच्छी नींद लें और योजनाएँ संयमित रखें।",
+  "status": "draft"
+ },
+ {
+  "signal": "ardhashtama_shani",
+  "lang": "en",
+  "variant": 2,
+  "text": "Saturn is in the 4th from your Moon. Give home and rest a little more attention.",
+  "status": "draft"
+ },
+ {
+  "signal": "ardhashtama_shani",
+  "lang": "hi",
+  "variant": 2,
+  "text": "शनि आपके चंद्र से चौथे भाव में है। घर और आराम पर थोड़ा ज़्यादा ध्यान दें।",
+  "status": "draft"
+ },
+ {
+  "signal": "ardhashtama_shani",
+  "lang": "en",
+  "variant": 3,
+  "text": "A Dhaiya period: steady effort beats speed. Be patient with domestic matters.",
+  "status": "draft"
+ },
+ {
+  "signal": "ardhashtama_shani",
+  "lang": "hi",
+  "variant": 3,
+  "text": "ढैया का दौर: गति से ज़्यादा स्थिर प्रयास काम आता है। घर के मामलों में धैर्य रखें।",
+  "status": "draft"
+ },
+ {
+  "signal": "mercury_retrograde",
+  "lang": "en",
+  "variant": 2,
+  "text": "Mercury is retrograde in {sign}. Back up files and confirm appointments.",
+  "status": "draft"
+ },
+ {
+  "signal": "mercury_retrograde",
+  "lang": "hi",
+  "variant": 2,
+  "text": "बुध {sign} में वक्री है। फ़ाइलों का बैकअप लें और मुलाकातों की पुष्टि करें।",
+  "status": "draft"
+ },
+ {
+  "signal": "mercury_retrograde",
+  "lang": "en",
+  "variant": 3,
+  "text": "A retrograde Mercury in {sign}. Slow your messages and revisit old drafts.",
+  "status": "draft"
+ },
+ {
+  "signal": "mercury_retrograde",
+  "lang": "hi",
+  "variant": 3,
+  "text": "{sign} में बुध वक्री है। संदेश धीरे भेजें और पुराने मसौदे दोबारा देखें।",
+  "status": "draft"
+ },
+ {
+  "signal": "dasha",
+  "lang": "en",
+  "variant": 2,
+  "text": "Your current period is {mahadasha}-{antardasha}. Notice which themes keep returning.",
+  "status": "draft"
+ },
+ {
+  "signal": "dasha",
+  "lang": "hi",
+  "variant": 2,
+  "text": "आपकी वर्तमान दशा {mahadasha}-{antardasha} है। देखें कि कौन-से विषय बार-बार लौटते हैं।",
+  "status": "draft"
+ },
+ {
+  "signal": "dasha",
+  "lang": "en",
+  "variant": 3,
+  "text": "A {mahadasha} cycle, with {antardasha} sub-period running. Use it to focus your effort.",
+  "status": "draft"
+ },
+ {
+  "signal": "dasha",
+  "lang": "hi",
+  "variant": 3,
+  "text": "{mahadasha} की दशा में {antardasha} की अंतर्दशा चल रही है। इसे अपने प्रयास केंद्रित करने में लगाएँ।",
+  "status": "draft"
+ },
+ {
+  "signal": "coming_up_saturn_ingress",
+  "lang": "en",
+  "variant": 2,
+  "text": "Saturn changes sign soon, into {to_sign}. Start adjusting long-term plans.",
+  "status": "draft"
+ },
+ {
+  "signal": "coming_up_saturn_ingress",
+  "lang": "hi",
+  "variant": 2,
+  "text": "शनि जल्द राशि बदलकर {to_sign} में जाएगा। दीर्घकालिक योजनाओं को ढालना शुरू करें।",
+  "status": "draft"
+ },
+ {
+  "signal": "coming_up_saturn_ingress",
+  "lang": "en",
+  "variant": 3,
+  "text": "A shift is near: Saturn heads to {to_sign}. Take stock of your commitments.",
+  "status": "draft"
+ },
+ {
+  "signal": "coming_up_saturn_ingress",
+  "lang": "hi",
+  "variant": 3,
+  "text": "बदलाव निकट है: शनि {to_sign} की ओर बढ़ रहा है। अपनी प्रतिबद्धताओं का जायज़ा लें।",
+  "status": "draft"
+ },
+ {
+  "signal": "coming_up_jupiter_ingress",
+  "lang": "en",
+  "variant": 2,
+  "text": "Jupiter moves into {to_sign} soon. Think about where you want to grow.",
+  "status": "draft"
+ },
+ {
+  "signal": "coming_up_jupiter_ingress",
+  "lang": "hi",
+  "variant": 2,
+  "text": "गुरु जल्द {to_sign} में जाएगा। सोचें कि आप कहाँ बढ़ना चाहते हैं।",
+  "status": "draft"
+ },
+ {
+  "signal": "coming_up_jupiter_ingress",
+  "lang": "en",
+  "variant": 3,
+  "text": "A new transit is coming: Jupiter to {to_sign}. Prepare your goals.",
+  "status": "draft"
+ },
+ {
+  "signal": "coming_up_jupiter_ingress",
+  "lang": "hi",
+  "variant": 3,
+  "text": "नया गोचर आ रहा है: गुरु {to_sign} में। अपने लक्ष्य तैयार करें।",
+  "status": "draft"
+ },
+ {
+  "signal": "coming_up_rahu_ingress",
+  "lang": "en",
+  "variant": 2,
+  "text": "Rahu is about to change sign, to {to_sign}. Watch for new interests and distractions.",
+  "status": "draft"
+ },
+ {
+  "signal": "coming_up_rahu_ingress",
+  "lang": "hi",
+  "variant": 2,
+  "text": "राहु राशि बदलकर {to_sign} में जाने वाला है। नई रुचियों और भटकावों पर नज़र रखें।",
+  "status": "draft"
+ },
+ {
+  "signal": "coming_up_rahu_ingress",
+  "lang": "en",
+  "variant": 3,
+  "text": "Rahu heads to {to_sign} soon. Stay flexible with plans.",
+  "status": "draft"
+ },
+ {
+  "signal": "coming_up_rahu_ingress",
+  "lang": "hi",
+  "variant": 3,
+  "text": "राहु जल्द {to_sign} की ओर जाएगा। योजनाओं में लचीले रहें।",
+  "status": "draft"
  }
 ]

@@ -20,4 +20,4 @@ Slots like `{nakshatra}` are filled by the engine. Aim for 3 to 4 variants per s
 Calm and practical. "Suits" and "go easy", never luck. No illness, loss, accident or death. No certainty
 words. Never "ancient" or "classical". Under 160 characters.
 
-Status: all lines are model-drafted samples, unreviewed.
+Status: 3 variants per signal and language (378 lines), all model-drafted and unreviewed. Hindi needs a native reader.
